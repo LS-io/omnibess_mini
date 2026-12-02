@@ -1,6 +1,6 @@
 # OmniBess-Mini v0.0.1
 
-Old: This repository contains a (public) Python-based model for simulating and sizing Energy Storage Systems (ESS), connected with a Renewable Energy Source behind-the-meter.
+This repository is a stable reproducible environment for bess optimisation and life-cycle impact assessment models and post-processors.
 
 ## Features
 
